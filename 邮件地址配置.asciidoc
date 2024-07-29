@@ -1,0 +1,7 @@
+1. 登录QQ邮箱
+2. 打开第三方服务
+![2024-07-29_160259](https://github.com/user-attachments/assets/1c8e525b-3e45-4b8d-9fe0-a43104089df3)
+3. 复制授权码
+![2024-07-29_160651](https://github.com/user-attachments/assets/1f2fcea7-fd9f-4f79-8f96-09432e804437)
+4. 填入邮箱地址配置
+![2024-07-29_160834](https://github.com/user-attachments/assets/3b5dd8fc-9fe6-4ce0-9983-71506f1ffd15)
