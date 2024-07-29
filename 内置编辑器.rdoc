@@ -1,0 +1,11 @@
+此功能需要可以访问Github
+
+1 开启译文编辑功能
+
+2 点击你需要编辑的译文
+
+https://github.com/0011000000110010/obsidian-i18n/blob/main/images/%E7%BC%96%E8%BE%91.png
+
+3 在编辑器中修改译文
+
+https://github.com/0011000000110010/obsidian-i18n/blob/main/images/%E8%AF%91%E6%96%87%E7%BC%96%E8%BE%91%E5%99%A8.png
