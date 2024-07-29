@@ -1,7 +1,0 @@
-1. 登录QQ邮箱
-2. 打开第三方服务
-![](https://github.com/0011000000110010/obsidian-i18n/blob/main/images/%E9%82%AE%E7%AE%B1%E5%9C%B0%E5%9D%80%E9%85%8D%E7%BD%AE-1.png)
-3. 复制授权码
-![](https://github.com/0011000000110010/obsidian-i18n/blob/main/images/%E9%82%AE%E7%AE%B1%E5%9C%B0%E5%9D%80%E9%85%8D%E7%BD%AE-2.png)
-4. 填入邮箱地址配置
-![](https://github.com/0011000000110010/obsidian-i18n/blob/main/images/%E9%82%AE%E7%AE%B1%E5%9C%B0%E5%9D%80%E9%85%8D%E7%BD%AE-3.png)
